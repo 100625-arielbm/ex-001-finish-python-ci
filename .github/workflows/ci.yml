@@ -6,7 +6,7 @@ on:
 
   pull_request:
     branches: [main]
-  # TODO: add `pull_request` trigger targeting `main` - 
+  # TODO: add `pull_request` trigger targeting `main`
 
 jobs:
   ci:
@@ -20,13 +20,15 @@ jobs:
         with:
           python-version: '3.12'
 
-      # TODO: install dependencies before running tests - Completed (needs confirmation)
+      # TODO: install dependencies before running tests
 
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      # TODO: run tests with `pytest test_app.py -v` - Completed (needs confirmation)
+      # TODO: run tests with `pytest test_app.py -v`
 
       - name : Run tests
         run : pytest test_app.py -v
+
+      # Checking PR trigger
 
