@@ -3,7 +3,10 @@ name: Python CI Starter
 on:
   push:
     branches: [main]
-  # TODO: add `pull_request` trigger targeting `main`
+
+  pull_request:
+    branches: [main]
+  # TODO: add `pull_request` trigger targeting `main` - 
 
 jobs:
   ci:
@@ -17,7 +20,13 @@ jobs:
         with:
           python-version: '3.12'
 
-      # TODO: install dependencies before running tests
+      # TODO: install dependencies before running tests - Completed (needs confirmation)
 
-      # TODO: run tests with `pytest test_app.py -v`
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # TODO: run tests with `pytest test_app.py -v` - Completed (needs confirmation)
+
+      - name : Run tests
+        run : pytest test_app.py -v
 
